@@ -1,0 +1,9 @@
+name: Task
+description: Setup, upkeep, writing or research
+labels: [chore]
+body:
+  - type: textarea
+    attributes: {label: What}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Done when}

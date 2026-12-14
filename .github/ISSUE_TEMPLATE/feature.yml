@@ -1,0 +1,11 @@
+name: Feature
+description: Something new for users or developers
+labels: [feature]
+body:
+  - type: textarea
+    attributes: {label: What, description: What should be built?}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Why, description: Which story or goal does it serve?}
+  - type: textarea
+    attributes: {label: Done when, description: How do we know it's finished?}
